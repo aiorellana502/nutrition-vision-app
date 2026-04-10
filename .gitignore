@@ -45,9 +45,17 @@ web/build/
 .DS_Store
 Thumbs.db
 
-# Environment
+# Environment (SECRETS - NEVER COMMIT)
 .env
+.env.local
+.env.production
 *.local
+credentials.json
+service-account.json
+*.pem
+*.key
+secrets/
+secrets.json
 
 # Docker
 .dockerignore
